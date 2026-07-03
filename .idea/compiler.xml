@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="matrix-link-gateway-netty" />
+        <module name="matrix-link-common" />
+        <module name="matrix-link-backend-mvc" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="matrix-link" options="-parameters" />
+      <module name="matrix-link-backend-mvc" options="-parameters" />
+      <module name="matrix-link-common" options="-parameters" />
+      <module name="matrix-link-gateway-netty" options="-parameters" />
+    </option>
+  </component>
+</project>
