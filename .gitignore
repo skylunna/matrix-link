@@ -26,6 +26,7 @@ HELP.md
 .sts4-cache
 
 ### IDE - IntelliJ IDEA ###
+.idea/
 *.iws
 *.iml
 *.ipr
